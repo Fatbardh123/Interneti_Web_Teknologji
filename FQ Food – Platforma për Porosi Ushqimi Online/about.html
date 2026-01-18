@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <!-- Kodimi i karaktereve -->
+  <meta charset="UTF-8">
+
+  <!-- Titulli i faqes -->
+  <title>Rreth Nesh – FQ Food</title>
+
+  <!-- Përshtatja për pajisje mobile -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Bootstrap CSS për stilizim dhe layout -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Google Font (Poppins) -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <!-- CSS i personalizuar -->
+  <link rel="stylesheet" href="css/fq-style.css">
+</head>
+
+<body id="fq-about">
+
+<!-- ================= NAVBAR (Menuja) ================= -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fq-navbar">
+  <div class="container">
+
+    <!-- Logo / Emri i faqes -->
+    <a class="navbar-brand fw-bold" href="index.html">FQ Food</a>
+
+    <!-- Butoni për menu në mobile -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#fqNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Linket e navigimit -->
+    <div class="collapse navbar-collapse" id="fqNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Ballina</a></li>
+        <li class="nav-item"><a class="nav-link active" href="about.html">Rreth Nesh</a></li>
+
+        <!-- Dropdown menu -->
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Faqet</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="products.html">Produktet</a></li>
+            <li><a class="dropdown-item" href="gallery.html">Galeria</a></li>
+            <li><a class="dropdown-item" href="blog.html">Blogu</a></li>
+            <li><a class="dropdown-item" href="team.html">Ekipi</a></li>
+            <li><a class="dropdown-item" href="testimonials.html">Vlerësimet</a></li>
+            <li><a class="dropdown-item" href="faq.html">Pyetje & Përgjigje</a></li>
+          </ul>
+        </li>
+
+        <li class="nav-item"><a class="nav-link" href="contact.html">Kontakti</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- ================= HEADER I FAQES ================= -->
+<header class="fq-page-header text-white text-center">
+  <div class="container">
+    <h1 class="display-5 fw-bold">Rreth FQ Food</h1>
+    <p class="lead">Cilësi, pasion dhe shije në çdo pjatë</p>
+  </div>
+</header>
+
+<!-- ================= KUSH JEMI NE ================= -->
+<section class="fq-section">
+  <div class="container">
+    <div class="row align-items-center">
+
+      <!-- Teksti -->
+      <div class="col-md-6">
+        <h2 class="fq-title">Kush Jemi Ne</h2>
+        <p class="fq-text">
+          FQ Food është një restorant modern i përkushtuar për të ofruar
+          ushqime të freskëta, të shijshme dhe cilësore. Ekipi ynë kombinon
+          receta tradicionale me teknika moderne gatimi.
+        </p>
+
+        <!-- Lista e avantazheve -->
+        <ul class="fq-list">
+          <li>Përbërës të freskët dhe natyral</li>
+          <li>Kuzhinierë profesionistë me përvojë</li>
+          <li>Kuzhinë moderne dhe higjienike</li>
+          <li>Shërbim i shpejtë dhe miqësor</li>
+        </ul>
+      </div>
+
+      <!-- Foto -->
+      <div class="col-md-6">
+        <img src="img/about-food.jpg" class="img-fluid rounded shadow" alt="Restoranti Ynë">
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= MISIONI & VIZIONI ================= -->
+<section class="fq-section bg-light">
+  <div class="container">
+    <div class="row text-center">
+
+      <!-- Misioni -->
+      <div class="col-md-6">
+        <h3 class="fq-title">Misioni Ynë</h3>
+        <p class="fq-text">
+          Të ofrojmë ushqim të shijshëm me përbërës të freskët,
+          duke garantuar kënaqësinë e klientëve.
+        </p>
+      </div>
+
+      <!-- Vizioni -->
+      <div class="col-md-6">
+        <h3 class="fq-title">Vizioni Ynë</h3>
+        <p class="fq-text">
+          Të bëhemi një markë lidere në fushën e ushqimit,
+          e njohur për cilësi dhe shërbim të shkëlqyer.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= CTA (Thirrje për veprim) ================= -->
+<section class="fq-cta text-white text-center">
+  <div class="container">
+    <h2>Dëshironi të dini më shumë?</h2>
+    <p>Shikoni menunë tonë ose na kontaktoni për më shumë informacion.</p>
+    <a href="products.html" class="btn btn-light btn-lg">Shiko Menunë</a>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="fq-footer text-center">
+  <p>© 2026 FQ Food | Të gjitha të drejtat e rezervuara</p>
+</footer>
+
+<!-- ================= BUTONI SCROLL TOP ================= -->
+<button id="fqScrollTop" class="btn btn-danger rounded-circle shadow"
+        style="position:fixed; bottom:40px; right:40px; display:none; z-index:1000;">
+  ↑
+</button>
+
+<!-- ================= SCRIPTET ================= -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/fq-main.js"></script>
+
+</body>
+</html>

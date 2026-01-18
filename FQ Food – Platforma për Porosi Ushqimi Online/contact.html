@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <!-- Kodimi i karaktereve -->
+  <meta charset="UTF-8">
+
+  <!-- Titulli i faqes -->
+  <title>Kontakti – FQ Food</title>
+
+  <!-- Responsive për telefona dhe tableta -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Bootstrap për stilizim -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Fonti Poppins -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <!-- CSS i faqes -->
+  <link rel="stylesheet" href="css/fq-style.css">
+</head>
+
+<body id="fq-contact">
+
+<!-- ================= MENUJA ================= -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fq-navbar">
+  <div class="container">
+
+    <!-- Logo -->
+    <a class="navbar-brand fw-bold" href="index.html">FQ Food</a>
+
+    <!-- Buton për mobile -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#fqNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Linket -->
+    <div class="collapse navbar-collapse" id="fqNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Ballina</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">Rreth Nesh</a></li>
+
+        <!-- Dropdown -->
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Faqet</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="products.html">Produktet</a></li>
+            <li><a class="dropdown-item" href="gallery.html">Galeria</a></li>
+            <li><a class="dropdown-item" href="blog.html">Blogu</a></li>
+            <li><a class="dropdown-item" href="team.html">Ekipi</a></li>
+            <li><a class="dropdown-item" href="testimonials.html">Vlerësimet</a></li>
+            <li><a class="dropdown-item" href="faq.html">FAQ</a></li>
+          </ul>
+        </li>
+
+        <!-- Faqja aktive -->
+        <li class="nav-item">
+          <a class="nav-link active" href="contact.html">Kontakti</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- ================= HEADER ================= -->
+<header class="fq-page-header text-white text-center">
+  <div class="container">
+    <h1 class="display-5 fw-bold">Na Kontaktoni</h1>
+    <p class="lead">Do të na pëlqente të dëgjonim nga ju</p>
+  </div>
+</header>
+
+<!-- ================= KONTAKTI ================= -->
+<section class="fq-section">
+  <div class="container">
+    <div class="row">
+
+      <!-- Forma e kontaktit -->
+      <div class="col-md-6">
+        <h2 class="fq-title">Na Shkruani</h2>
+
+        <form>
+          <!-- Emri -->
+          <div class="mb-3">
+            <label class="form-label">Emri i Plotë</label>
+            <input type="text" class="form-control" required>
+          </div>
+
+          <!-- Email -->
+          <div class="mb-3">
+            <label class="form-label">Email-i</label>
+            <input type="email" class="form-control" required>
+          </div>
+
+          <!-- Mesazhi -->
+          <div class="mb-3">
+            <label class="form-label">Mesazhi</label>
+            <textarea class="form-control" rows="4" required></textarea>
+          </div>
+
+          <!-- Butoni -->
+          <button type="submit" class="btn btn-danger">
+            Dërgo Mesazhin
+          </button>
+        </form>
+      </div>
+
+      <!-- Informacioni i kontaktit -->
+      <div class="col-md-6">
+        <h2 class="fq-title">Informacion Kontakti</h2>
+        <ul class="fq-list">
+          <li><strong>Adresa:</strong> Rruga Kryesore, Qyteti</li>
+          <li><strong>Telefoni:</strong> +383 44 000 000</li>
+          <li><strong>Email:</strong> info@fqfood.com</li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="fq-footer text-center">
+  <p>© 2026 FQ Food | Të gjitha të drejtat e rezervuara</p>
+</footer>
+
+<!-- ================= SCROLL TOP ================= -->
+<button id="fqScrollTop"
+        class="btn btn-danger rounded-circle shadow"
+        style="position:fixed; bottom:40px; right:40px; display:none; z-index:1000;">
+  ↑
+</button>
+
+<!-- ================= SCRIPTET ================= -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/fq-main.js"></script>
+
+</body>
+</html>

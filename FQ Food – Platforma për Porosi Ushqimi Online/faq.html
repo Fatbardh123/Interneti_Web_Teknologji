@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <!-- Kodimi i karaktereve -->
+  <meta charset="UTF-8">
+
+  <!-- Titulli i faqes -->
+  <title>FAQ – FQ Food</title>
+
+  <!-- Responsive për pajisje mobile -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Bootstrap për stilizim dhe komponentë -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  
+  <!-- Fonti Google Poppins -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  
+  <!-- CSS i personalizuar -->
+  <link rel="stylesheet" href="css/fq-style.css">
+</head>
+
+<body id="fq-faq">
+
+<!-- ================= MENUJA ================= -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fq-navbar">
+  <div class="container">
+
+    <!-- Logo -->
+    <a class="navbar-brand fw-bold" href="index.html">FQ Food</a>
+
+    <!-- Buton për mobile -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#fqNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Linket -->
+    <div class="collapse navbar-collapse" id="fqNav">
+      <ul class="navbar-nav ms-auto">
+
+        <li class="nav-item"><a class="nav-link" href="index.html">Ballina</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">Rreth Nesh</a></li>
+
+        <!-- Dropdown -->
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle active" href="#" data-bs-toggle="dropdown">
+            Faqet
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="products.html">Produktet</a></li>
+            <li><a class="dropdown-item" href="gallery.html">Porositë</a></li>
+            <li><a class="dropdown-item" href="blog.html">Blogu</a></li>
+            <li><a class="dropdown-item" href="team.html">Ekipi</a></li>
+            <li><a class="dropdown-item" href="testimonials.html">Vlerësimet</a></li>
+            <li><a class="dropdown-item active" href="faq.html">FAQ</a></li>
+          </ul>
+        </li>
+
+        <li class="nav-item"><a class="nav-link" href="contact.html">Kontakti</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- ================= HEADER ================= -->
+<header class="fq-page-header text-white text-center">
+  <div class="container">
+    <h1 class="display-5 fw-bold">Pyetje të Shpeshta</h1>
+    <p class="lead">
+      Gjeni përgjigje për pyetjet më të shpeshta rreth FQ Food
+    </p>
+  </div>
+</header>
+
+<!-- ================= FAQ ================= -->
+<section class="fq-section">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-lg-8 col-md-10">
+
+        <!-- Accordion i Bootstrap -->
+        <div class="accordion" id="fqFaqAccordion">
+
+          <!-- Pyetja 1 -->
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="headingOne">
+              <button class="accordion-button" type="button"
+                      data-bs-toggle="collapse" data-bs-target="#collapseOne">
+                Cilat janë oraret tuaja të punës?
+              </button>
+            </h2>
+            <div id="collapseOne"
+                 class="accordion-collapse collapse show"
+                 data-bs-parent="#fqFaqAccordion">
+              <div class="accordion-body">
+                Jemi të hapur nga ora 10:00 deri në 22:00, çdo ditë të javës.
+              </div>
+            </div>
+          </div>
+
+          <!-- Pyetja 2 -->
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="headingTwo">
+              <button class="accordion-button collapsed" type="button"
+                      data-bs-toggle="collapse" data-bs-target="#collapseTwo">
+                A ofroni dërgesë në shtëpi?
+              </button>
+            </h2>
+            <div id="collapseTwo"
+                 class="accordion-collapse collapse"
+                 data-bs-parent="#fqFaqAccordion">
+              <div class="accordion-body">
+                Po, ofrojmë dërgesë brenda qytetit. Na kontaktoni për më shumë informata.
+              </div>
+            </div>
+          </div>
+
+          <!-- Pyetja 3 -->
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="headingThree">
+              <button class="accordion-button collapsed" type="button"
+                      data-bs-toggle="collapse" data-bs-target="#collapseThree">
+                A mund ta personalizoj porosinë time?
+              </button>
+            </h2>
+            <div id="collapseThree"
+                 class="accordion-collapse collapse"
+                 data-bs-parent="#fqFaqAccordion">
+              <div class="accordion-body">
+                Sigurisht! Ju lutemi njoftoni stafin gjatë porosisë.
+              </div>
+            </div>
+          </div>
+
+          <!-- Pyetja 4 -->
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="headingFour">
+              <button class="accordion-button collapsed" type="button"
+                      data-bs-toggle="collapse" data-bs-target="#collapseFour">
+                A keni opsione vegane?
+              </button>
+            </h2>
+            <div id="collapseFour"
+                 class="accordion-collapse collapse"
+                 data-bs-parent="#fqFaqAccordion">
+              <div class="accordion-body">
+                Po, kemi disa pjata vegane. Shikoni menunë për detaje.
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="fq-footer text-center">
+  <p>© 2026 FQ Food | Të gjitha të drejtat e rezervuara</p>
+</footer>
+
+<!-- ================= SCROLL TOP ================= -->
+<button id="fqScrollTop"
+        class="btn btn-danger rounded-circle shadow"
+        style="position:fixed; bottom:40px; right:40px; display:none; z-index:1000;">
+  ↑
+</button>
+
+<!-- ================= SCRIPTET ================= -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/fq-main.js"></script>
+
+</body>
+</html>

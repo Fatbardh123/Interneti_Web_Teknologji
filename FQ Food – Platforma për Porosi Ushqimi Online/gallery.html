@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <!-- Kodimi i karaktereve -->
+  <meta charset="UTF-8">
+
+  <!-- Titulli i faqes -->
+  <title>Porosit Online – FQ Food</title>
+
+  <!-- Responsive për mobile -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Fonti Poppins -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <!-- CSS personal -->
+  <link rel="stylesheet" href="css/fq-style.css">
+
+  <!-- Stil i vogël për hover -->
+  <style>
+    .fq-gallery-card:hover {
+      transform: scale(1.03);
+      transition: all 0.3s ease;
+    }
+
+    /* Animacion i thjeshtë për modalin */
+    .modal.fade .modal-dialog {
+      transform: translateY(-50px);
+      transition: transform 0.3s ease-out;
+    }
+    .modal.fade.show .modal-dialog {
+      transform: translateY(0);
+    }
+  </style>
+</head>
+
+<body id="fq-gallery">
+
+<!-- ================= NAVBAR ================= -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fq-navbar">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="index.html">FQ Food</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#fqNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="fqNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Ballina</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">Rreth Nesh</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle active" href="#" data-bs-toggle="dropdown">
+            Faqet
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item active" href="gallery.html">Porosit Online</a></li>
+            <li><a class="dropdown-item" href="products.html">Produktet</a></li>
+            <li><a class="dropdown-item" href="blog.html">Blogu</a></li>
+            <li><a class="dropdown-item" href="team.html">Ekipi</a></li>
+            <li><a class="dropdown-item" href="testimonials.html">Vlerësimet</a></li>
+            <li><a class="dropdown-item" href="faq.html">FAQ</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Kontakti</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- ================= HEADER ================= -->
+<section class="container text-center fq-section">
+  <h1 class="fq-title">Porosit Online</h1>
+  <p class="fq-text">
+    Klikoni “Porosit Tani” për të bërë porosinë tuaj shpejt dhe lehtë.
+  </p>
+</section>
+
+<!-- ================= PRODUKTET ================= -->
+<section class="fq-section">
+  <div class="container">
+    <div class="row g-4">
+
+      <!-- Produkt 1 -->
+      <div class="col-md-4 col-sm-6">
+        <div class="card fq-gallery-card shadow text-center">
+          <img src="img/food1.jpg" class="card-img-top" alt="Pulë e Pjekur">
+          <div class="card-body">
+            <h5 class="card-title">Pulë e Pjekur</h5>
+            <p class="card-text">
+              E pjekur perfekt me erëza dhe perime të freskëta.
+            </p>
+            <button class="btn btn-danger fq-order-btn">Porosit Tani</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Produkt 2 -->
+      <div class="col-md-4 col-sm-6">
+        <div class="card fq-gallery-card shadow text-center">
+          <img src="img/food2.jpg" class="card-img-top" alt="Pasta Italiane">
+          <div class="card-body">
+            <h5 class="card-title">Pasta Italiane</h5>
+            <p class="card-text">
+              Recetë klasike me salcë domatesh dhe erëza të freskëta.
+            </p>
+            <button class="btn btn-danger fq-order-btn">Porosit Tani</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Produkt 3 -->
+      <div class="col-md-4 col-sm-6">
+        <div class="card fq-gallery-card shadow text-center">
+          <img src="img/food3.jpg" class="card-img-top" alt="Burger Deluxe">
+          <div class="card-body">
+            <h5 class="card-title">Burger Deluxe</h5>
+            <p class="card-text">
+              Burger i shijshëm me djathë dhe salcë speciale.
+            </p>
+            <button class="btn btn-danger fq-order-btn">Porosit Tani</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Produkt 4 -->
+      <div class="col-md-4 col-sm-6">
+        <div class="card fq-gallery-card shadow text-center">
+          <img src="img/food4.jpg" class="card-img-top" alt="Fast Food">
+          <div class="card-body">
+            <h5 class="card-title">Fast Food</h5>
+            <p class="card-text">
+              Ushqim i shpejtë dhe shumë i shijshëm.
+            </p>
+            <button class="btn btn-danger fq-order-btn">Porosit Tani</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Produkt 5 -->
+      <div class="col-md-4 col-sm-6">
+        <div class="card fq-gallery-card shadow text-center">
+          <img src="img/food5.jpg" class="card-img-top" alt="Pasta">
+          <div class="card-body">
+            <h5 class="card-title">Pasta</h5>
+            <p class="card-text">
+              Pjatë tradicionale me shije të pasur.
+            </p>
+            <button class="btn btn-danger fq-order-btn">Porosit Tani</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Produkt 6 -->
+      <div class="col-md-4 col-sm-6">
+        <div class="card fq-gallery-card shadow text-center">
+          <img src="img/food6.jpg" class="card-img-top" alt="Ëmbëlsirë">
+          <div class="card-body">
+            <h5 class="card-title">Ëmbëlsirë</h5>
+            <p class="card-text">
+              Fundi perfekt i një vakti të shijshëm.
+            </p>
+            <button class="btn btn-danger fq-order-btn">Porosit Tani</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= MODAL I POROSISË ================= -->
+<div class="modal fade" id="fqOrderModal" tabindex="-1">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h5 class="modal-title">Vendos Porosinë</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body">
+        <form id="fqOrderForm">
+
+          <div class="mb-3">
+            <label class="form-label">Emri i Plotë</label>
+            <input type="text" class="form-control" id="orderName" required>
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label">Email-i</label>
+            <input type="email" class="form-control" id="orderEmail" required>
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label">Produkti</label>
+            <input type="text" class="form-control" id="orderDish" readonly>
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label">Sasia</label>
+            <input type="number" class="form-control" id="orderQuantity" min="1" value="1" required>
+          </div>
+
+          <button type="submit" class="btn btn-danger w-100">
+            Konfirmo Porosinë
+          </button>
+
+        </form>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- ================= FOOTER ================= -->
+<footer class="fq-footer text-center">
+  <p>© 2026 FQ Food | Të gjitha të drejtat e rezervuara</p>
+</footer>
+
+<!-- ================= SCROLL TOP ================= -->
+<button id="fqScrollTop"
+        class="btn btn-danger rounded-circle shadow"
+        style="position:fixed; bottom:40px; right:40px; display:none; z-index:1000;">
+  ↑
+</button>
+
+<!-- ================= SCRIPTET ================= -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/fq-main.js"></script>
+
+</body>
+</html>

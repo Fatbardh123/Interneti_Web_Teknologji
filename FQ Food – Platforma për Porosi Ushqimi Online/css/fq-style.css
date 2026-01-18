@@ -1,0 +1,29 @@
+
+body{font-family:'Poppins',sans-serif;}
+.fq-navbar{background:#1b1b1b;}
+.fq-section{padding:80px 0;}
+.fq-title{color:#c1121f;font-weight:600;}
+.fq-text{font-size:18px;}
+.fq-footer{background:#1b1b1b;color:#fff;padding:20px;}
+
+.fq-gallery-card img {
+  height: 200px;        /* lartësia e njëjtë për të gjithë */
+  width: 100%;          /* mbush card-in horizontal */
+  object-fit: cover;    /* ruan raportin dhe mbush frame */
+  border-top-left-radius: 0.5rem;
+  border-top-right-radius: 0.5rem;
+}
+/* Modal form */
+#fqOrderForm .form-label {
+  font-weight: 600;
+}
+#fqOrderForm input {
+  border-radius: 0.25rem;
+}
+#fqOrderForm button {
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+#fqOrderForm button:hover {
+  transform: scale(1.03);
+}
